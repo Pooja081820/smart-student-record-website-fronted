@@ -1,0 +1,9 @@
+body { font-family: sans-serif; padding: 20px; color: #333; }
+.form-box { margin-bottom: 20px; display: flex; gap: 10px; flex-wrap: wrap; }
+input { padding: 8px; border: 1px solid #ccc; border-radius: 4px; }
+button { padding: 8px 15px; cursor: pointer; background: #28a745; color: white; border: none; border-radius: 4px; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { padding: 12px; text-align: left; border: 1px solid #ddd; }
+th { background-color: #f4f4f4; }
+.edit-btn { background: #ffc107; color: black; margin-right: 5px; }
+.del-btn { background: #dc3545; color: white; }
